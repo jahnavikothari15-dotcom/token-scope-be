@@ -1,0 +1,38 @@
+# Python backend .gitignore
+# Byte-compiled / optimized files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+*.egg-info/
+.dist/
+build/
+
+# Virtual environments
+venv/
+.env/
+.env*/
+
+# Environment variables file
+.env
+
+# IDE / editor settings
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+
+# Test caches
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Logs
+*.log
+
+# Misc
+.DS_Store
